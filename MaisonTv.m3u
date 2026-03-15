@@ -1,7 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="[channel_id]" tvg-logo="[logo_url]" group-title="France;Francais",[Channel Name]
-[http://stream_url]
-
 #EXTINF:-1 tvg-id="6ter.fr@SD" tvg-logo="https://i.imgur.com/2nd5Cox.png" group-title="France;Francais;Entertainment",6ter (1080p) [Geo-blocked] [Geo-Blocked]
 https://viamotionhsi.netplus.ch/live/eds/6ter/browser-HLS8/6ter.m3u8
 #EXTINF:-1 tvg-id="20MinutesTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/20_Minutes_TV_IDF_logo_%282023%29.png/960px-20_Minutes_TV_IDF_logo_%282023%29.png" group-title="France;Francais;General",20 Minutes TV (1080p)
