@@ -1,2 +1,46 @@
 # TeleMaison
 M3U Repo For My House You Can Watch The Same Things I Do If You Wish
+## Souces
+https://iptv-org.github.io/iptv/countries/fr.m3u
+https://iptv-org.github.io/iptv/cities/camtr.m3u
+https://iptv-org.github.io/iptv/cities/caque.m3u
+https://iptv-org.github.io/iptv/cities/carim.m3u
+https://iptv-org.github.io/iptv/cities/casag.m3u
+https://iptv-org.github.io/iptv/cities/casbr.m3u
+https://iptv-org.github.io/iptv/cities/catrr.m3u
+https://iptv-org.github.io/iptv/cities/caott.m3u
+https://iptv-org.github.io/iptv/cities/cator.m3u
+https://iptv-org.github.io/iptv/cities/cawnd.m3u
+https://iptv-org.github.io/iptv/cities/canee.m3u
+https://iptv-org.github.io/iptv/cities/cawnp.m3u
+https://iptv-org.github.io/iptv/cities/cafre.m3u
+https://iptv-org.github.io/iptv/cities/camnt.m3u
+https://iptv-org.github.io/iptv/cities/cahal.m3u
+https://iptv-org.github.io/iptv/cities/cacal.m3u
+https://iptv-org.github.io/iptv/cities/caedm.m3u
+https://iptv-org.github.io/iptv/cities/calng.m3u
+https://iptv-org.github.io/iptv/cities/cavan.m3u
+https://iptv-org.github.io/iptv/cities/cavic.m3u
+https://iptv-org.github.io/iptv/cities/casjf.m3u
+https://iptv-org.github.io/iptv/cities/cayzf.m3u
+https://iptv-org.github.io/iptv/cities/caiql.m3u
+https://iptv-org.github.io/iptv/cities/cacha.m3u
+https://iptv-org.github.io/iptv/cities/careg.m3u
+https://iptv-org.github.io/iptv/cities/usalb.m3u
+https://iptv-org.github.io/iptv/cities/usnyc.m3u
+https://iptv-org.github.io/iptv/cities/usroc.m3u
+https://iptv-org.github.io/iptv/cities/ussea.m3u
+https://iptv-org.github.io/iptv/cities/ustiw.m3u
+https://iptv-org.github.io/iptv/cities/usjax.m3u
+https://iptv-org.github.io/iptv/cities/usmia.m3u
+https://iptv-org.github.io/iptv/cities/usiyh.m3u
+https://iptv-org.github.io/iptv/cities/uszgv.m3u
+https://iptv-org.github.io/iptv/cities/usorl.m3u
+https://iptv-org.github.io/iptv/cities/ustpa.m3u
+https://iptv-org.github.io/iptv/cities/ushou.m3u
+https://iptv-org.github.io/iptv/cities/usdal.m3u
+https://iptv-org.github.io/iptv/cities/usaus.m3u
+https://iptv-org.github.io/iptv/cities/usfwt.m3u
+https://iptv-org.github.io/iptv/cities/ussat.m3u
+https://iptv-org.github.io/iptv/cities/uslax.m3u
+https://iptv-org.github.io/iptv/cities/ussfo.m3u
